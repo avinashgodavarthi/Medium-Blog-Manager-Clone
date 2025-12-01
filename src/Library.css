@@ -4,7 +4,7 @@
 
 /* Push content right so it does NOT hide under Sidebar */
 .library-content {
-  margin-left: 260px; 
+  margin-left: 300px; 
   padding: 20px;
   width: 100%;
 }

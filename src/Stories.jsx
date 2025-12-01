@@ -46,6 +46,7 @@
 import React, { useEffect, useState } from 'react'
 import Sidebar from './Sidebar'
 import "./Stories.css"
+import { toast } from 'react-toastify'
 
 function Stories(){
 
@@ -65,6 +66,7 @@ function Stories(){
         fetchdata()
     },[])
 
+
     function handleOpen(blog){
         setSelectedBlog(blog)
         setOpenPopup(true)
@@ -74,6 +76,10 @@ function Stories(){
         setOpenPopup(false)
         setSelectedBlog(null)
     }
+
+    
+
+   
 
     return(
         <div className='stories-container'>
@@ -117,6 +123,8 @@ function Stories(){
                       <div className="popup-scroll">
                         <h2 className='popup-title'>{selectedBlog.myTitle}</h2>
                         <p className='popup-description'>{selectedBlog.myDescription}</p>
+
+                       
                       </div>
                             
                     </div>

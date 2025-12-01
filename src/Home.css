@@ -95,3 +95,12 @@
 .suggestions-box p:hover {
   background: #f0f0f0;
 }
+
+.delete{
+  height: 30px;
+  width: 80px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}

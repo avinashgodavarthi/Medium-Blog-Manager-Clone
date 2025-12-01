@@ -52,3 +52,19 @@
   font-weight: 600;
   transform: translateX(5px);
 }
+
+.count-badge {
+  background: red;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-left: auto;
+}
+
+
+
+
+
+
+

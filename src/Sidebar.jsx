@@ -47,7 +47,6 @@
 
 
 
-
 import React from "react";
 import { GoHome } from "react-icons/go";
 import { IoBookmarks } from "react-icons/io5";
@@ -57,7 +56,7 @@ import { TbCalendarStats } from "react-icons/tb";
 import { useNavigate } from "react-router-dom";
 import "./Sidebar.css";
 
-function Sidebar() {
+function Sidebar({ libraryCount }) {
   var navigate = useNavigate();
 
   function iconhome() {
@@ -76,8 +75,8 @@ function Sidebar() {
     navigate("/stats");
   }
 
-  function iconprofile(){
-    navigate('/profile')
+  function iconprofile() {
+    navigate("/profile");
   }
 
   return (
@@ -89,7 +88,7 @@ function Sidebar() {
       </div>
 
       <div className="sidebar-item" onClick={iconlibrary}>
-        <IoBookmarks /> Library
+        <IoBookmarks /> Library ({libraryCount})
       </div>
 
       <div className="sidebar-item" onClick={iconstories}>

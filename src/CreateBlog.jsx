@@ -96,11 +96,13 @@ function CreateBlog(){
             toast.error("Failed to create the Blog")
         }
     }
+
+    
     return(
 
         <div className="create-page">
             <ToastContainer autoClose = {1000}/>
-            <h1 className="medium-title">MEDIUM</h1>
+            
 
             <Sidebar/>
 

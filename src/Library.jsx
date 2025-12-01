@@ -96,7 +96,7 @@ function Library(){
 
     return(
         <div className="library-layout">
-            <Sidebar/>
+            <Sidebar libraryCount={data.length}/>
             <ToastContainer autoClose={1000} />
 
             <div className="library-content">

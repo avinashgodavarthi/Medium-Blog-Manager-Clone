@@ -106,6 +106,9 @@ function Home() {
     fetchdata();
   }, []);
 
+
+  // added to library blogs// 
+
   async function iconLibrary(myitem) {
     var response = await fetch(
       "https://6927d9e3b35b4ffc501346a2.mockapi.io/library",
@@ -119,6 +122,9 @@ function Home() {
     if (response.ok) toast.success("Added to Library");
     else toast.error("Failed to Add");
   }
+
+
+   // for search the blogs//
 
   function handleSearchChange(e) {
     const value = e.target.value;
@@ -139,6 +145,20 @@ function Home() {
   const filteredBlogs = data.filter((blog) =>
     blog.myTitle.toLowerCase().includes(search.toLowerCase())
   );
+
+
+  // for delete//
+
+  async function handledelete(id) {
+    var response = await fetch(`https://6927d9e3b35b4ffc501346a2.mockapi.io/blog/${id}`,{
+      method: "DELETE"
+    })
+    if(response.ok){
+      toast.success("Blog Deleted Permanently")
+      fetchdata()
+    }
+  }
+
 
   return (
     <div className="home-container">
@@ -182,6 +202,8 @@ function Home() {
           <div className="blog-card" key={item.id}>
             <h3 className="blog-title">{item.myTitle}</h3>
             <p className="blog-desc">{item.myDescription}</p>
+
+            <button className="delete" onClick={()=>handledelete(item.id)}>Remove</button>
 
             <button className="save-btn" onClick={() => iconLibrary(item)}>
               <CiBookmarkPlus className="save-icon" />
